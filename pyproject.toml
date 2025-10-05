@@ -1,0 +1,14 @@
+[project]
+name = "learning-ai-agents"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "langchain>=0.3.27",
+    "langchain-chroma>=0.2.6",
+    "langchain-openai>=0.3.34",
+    "langgraph>=0.6.8",
+    "python-dotenv>=1.1.1",
+    "yt-transcript>=0.1.4",
+]
